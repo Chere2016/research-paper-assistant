@@ -1,0 +1,14 @@
+# data, indexes and run databases are made by the scripts, not shared
+data/
+mlruns/
+*.db
+
+# secrets: API keys live in environment variables, never in files
+.env
+
+# python and tool leftovers
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/

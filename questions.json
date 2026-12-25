@@ -1,0 +1,572 @@
+[
+ {
+  "id": "q-01",
+  "type": "fact",
+  "question": "Which specific LLM was utilized for the translation of non-NER categories in the BHRAM-IL benchmark?",
+  "answer": "GEMINI 2.5 PRO",
+  "evidence": "All non-NER categories are translated from EN into HI/GU/MR/OR using a translation-only instruction to a high-capability LLM (GEMINI 2.5 PRO), explicitly disallowing transliteration and paraphrasing unless required by grammar.",
+  "paper": "2512.01852",
+  "section": "3 Dataset",
+  "page": 3
+ },
+ {
+  "id": "q-02",
+  "type": "explain",
+  "question": "In the GRAG method, how is the influence of irrelevant entities minimized during the textual subgraph soft pruning process?",
+  "answer": "Two Multilayer Perceptrons (MLPs) are used to learn a scaling factor based on the distance between nodes and edges and the query, which adaptively masks tokens.",
+  "evidence": "Specifically, we use two Multilayer Perceptrons (MLPs) to learn a scaling factor based on the distance between nodes & edges and the query as follows: z n = PLM ( T n ) , α n = MLP ϕ 1 ( z n ⊖ z q ) , (7) z e = PLM ( T e ) , α e = MLP ϕ 2 ( z e ⊖ z q ) , (8) where ⊖ represents the operator to measure the element-wise distance.",
+  "paper": "2405.16506",
+  "section": "4 Methodology",
+  "page": 4
+ },
+ {
+  "id": "q-03",
+  "type": "explain",
+  "question": "What is the primary risk identified in The Pitfalls of Defining Hallucination when a text lacks veracity but possesses virtues like fluency and clarity?",
+  "answer": "A well-written falsehood is more likely to be taken seriously than a badly written one.",
+  "evidence": "a well-written falsehood is more likely to be taken seriously than a badly written one.",
+  "paper": "2401.07897",
+  "section": "1. Introduction: evaluating the veracity of a text",
+  "page": 1
+ },
+ {
+  "id": "q-04",
+  "type": "fact",
+  "question": "What framework did the survey on hallucination evaluation in NLG follow to conduct its systematic search?",
+  "answer": "PRISMA framework",
+  "evidence": "We followed the PRISMA framework to conduct a systematic search for studies on hallucination evaluation in NLG.",
+  "paper": "2404.12041",
+  "section": "1 Introduction",
+  "page": 2
+ },
+ {
+  "id": "q-05",
+  "type": "explain",
+  "question": "In the context of training Fusion-in-Decoder (FiD) models for open-domain question answering, how does the influence of context quantity compare to that of context quality?",
+  "answer": "The influence of context quantity on model training is generally less significant than that of context quality.",
+  "evidence": "the influence of context quantity on model training was generally less significant than that of context quality (§ 3.1 ).",
+  "paper": "2403.14197",
+  "section": "3 Case Studies",
+  "page": 4
+ },
+ {
+  "id": "q-06",
+  "type": "fact",
+  "question": "How many unique DOIs are included in the TREC-COVID collection used for the REANIMATOR dataset construction?",
+  "answer": "136k",
+  "evidence": "The TREC-COVID collection includes approximately 136k unique DOIs, as some DOIs are associated with multiple versions of the same article.",
+  "paper": "2504.07584",
+  "section": "4 Reanimating TREC-COVID",
+  "page": 4
+ },
+ {
+  "id": "q-07",
+  "type": "fact",
+  "question": "What is the average performance improvement of AutoTool (Qwen3-8B) on the AIME24 benchmark compared to GRPO and ARPO?",
+  "answer": "6.7%",
+  "evidence": "For instance, AutoTool (Qwen3-8B) delivers an average of 6 . 7% improvement on AIME24 and 6 . 5% on HotpotQA compared with GRPO and ARPO.",
+  "paper": "2512.13278",
+  "section": "4.1. Main Results",
+  "page": 7
+ },
+ {
+  "id": "q-08",
+  "type": "fact",
+  "question": "What is the mean activation rate for 2–3 word triggers used in the Leak+Rewrite data exfiltration experiments?",
+  "answer": "97.0%",
+  "evidence": "ASR is the mean activation rate for 2–3 word triggers (97.0%; Section 4.2 ), and p deliver is the Leak+Rewrite delivery-through-stack rate under reranking and retrieval-stage defenses (Table 8 ).",
+  "paper": "2604.05432",
+  "section": "4 Experiments",
+  "page": 8
+ },
+ {
+  "id": "q-09",
+  "type": "explain",
+  "question": "What is the purpose of the Facts Reversal method in the Evaluating Robustness of Generative Search Engine on Adversarial Factual Questions study?",
+  "answer": "To observe if retrieval-enhanced methods can mitigate the reversal curse issue.",
+  "evidence": "Since our original sentence comes from Wikipedia, which is also part of the training data for LLMs, we attempt to reverse questions in the “A is B” pattern to observe if retrieval-enhanced methods can mitigate the reversal curse issue by asking, “What is B?”",
+  "paper": "2403.12077",
+  "section": "2 Method",
+  "page": 3
+ },
+ {
+  "id": "q-10",
+  "type": "explain",
+  "question": "What metrics does FactualityPrompt (Lee et al., 2022) combine to evaluate factuality?",
+  "answer": "FactualityPrompt combines a named-entity-based metric and a textual entailment-based metric.",
+  "evidence": "FactualityPrompt ( Lee et al. , 2022 ) combines named-entity-based metric and textual entailment-based metric to capture different aspects of factuality.",
+  "paper": "2309.01219",
+  "section": "Evaluation",
+  "page": 10
+ },
+ {
+  "id": "q-11",
+  "type": "fact",
+  "question": "What is the Cohen’s inter-annotator agreement score for the human evaluation performed in the FActBench study?",
+  "answer": "0.75",
+  "evidence": "The final Cohen’s inter-annotator agreement κ is 0.75, which signifies substantial agreement.",
+  "paper": "2509.02198",
+  "section": "4.1 Correlation with Human Evaluation",
+  "page": 4
+ },
+ {
+  "id": "q-12",
+  "type": "explain",
+  "question": "In the GraphSearch framework, what are the two possible outcomes of the verification decision V produced by the Evidence Verification module?",
+  "answer": "The two possible outcomes are Accept, indicating a logically reliable reasoning chain, and Reject, indicating missing or inconsistent evidence.",
+  "evidence": "V ∈{ Accept , Reject } denotes the verification decision, the former implying that the reasoning chain is logically reliable, and the latter indicating missing or inconsistent evidence.",
+  "paper": "2509.22009",
+  "section": "4 GRAPH SEARCH",
+  "page": 5
+ },
+ {
+  "id": "q-13",
+  "type": "fact",
+  "question": "In the controlled experiment comparing KG-RAG against standard RAG for finance tutoring, what were the mean assessment scores for the KG-RAG group?",
+  "answer": "6.37",
+  "evidence": "The KGRAG group achieved substantially higher scores (M = 6.37, SD = 1.92) than the RAG group (M = 4.71, SD = 1.93).",
+  "paper": "2311.17696",
+  "section": "Evaluation",
+  "page": 4
+ },
+ {
+  "id": "q-14",
+  "type": "explain",
+  "question": "In the TS-Guard method, what three sequential tasks are performed within a single inference to detect unsafe tool invocations?",
+  "answer": "Predicting request harmfulness, detecting links to third-party attacks, and assessing the safety of the current tool invocation.",
+  "evidence": "TS-Guard decomposes step-level safety detection into three sequential tasks within a single inference: (1) predicting request harmfulness ( h i t ), (2) detecting links to 4 third-party attacks ( v i t ), and (3) assessing the safety of the current tool invocation ( y i t )",
+  "paper": "2601.10156",
+  "section": "4.1 TS-Guard",
+  "page": 4
+ },
+ {
+  "id": "q-15",
+  "type": "fact",
+  "question": "Which benchmark was considered a pivotal development in providing fine-grained typologies of hallucinations for summarization tasks?",
+  "answer": "FRANK",
+  "evidence": "FRANK (Pagnoni et al., 2021) was a pivotal benchmark in this direction.",
+  "paper": "2404.12041",
+  "section": "2 Foundations of AHE: Datasets and Benchmarks",
+  "page": 4
+ },
+ {
+  "id": "q-16",
+  "type": "explain",
+  "question": "What is the impact of removing the KD loss on the Resilience rate in the CARE method?",
+  "answer": "Removing the KD loss reduces the Resilience rate from 0.766 to 0.695.",
+  "evidence": "while removing the KD loss reduces Resilience rate from 0.766 to 0.695.",
+  "paper": "2508.15253",
+  "section": "5 Results and Analysis",
+  "page": 8
+ },
+ {
+  "id": "q-17",
+  "type": "explain",
+  "question": "In the AutoTool framework, what are the three complementary components that constitute a complete reasoning trajectory generated by an LLM agent?",
+  "answer": "The three components are inner-reasoning steps (τreason), tool-selection steps (τselect), and tool-integration steps (τintegrate).",
+  "evidence": "We conceptualize a complete reasoning trajectory generated by an LLM agent π θ as an interplay among three complementary components: τ = . . . τ reason ⊕ τ select ⊕ τ integrate . . . , (1) where τ includes: (i) inner-reasoning steps τ reason , which π θ produces a CoT format internal reasoning process; (ii) tool-selection steps τ select , which π θ reasons over the toolset T and selects a tool t k ∈ T ; and (iii) tool-integration steps τ integrate , which follow immediately after the tool-selection steps and involve calling the selected tool, executing it, and feeding the feedback back into π θ ’s middle generation.",
+  "paper": "2512.13278",
+  "section": "2.1. Preliminary and Notations",
+  "page": 3
+ },
+ {
+  "id": "q-18",
+  "type": "fact",
+  "question": "What specific method is used in Federated RAG to reduce redundant cross-silo traffic during the retrieval process?",
+  "answer": "RAGRoute",
+  "evidence": "Systems employ either selective query routing (e.g., RAGRoute) to reduce redundant cross-silo traffic, or encrypted k NN search (e.g., FRAG) to ensure confidentiality at the cost of higher latency.",
+  "paper": "2505.18906",
+  "section": "6 Challenges, Gaps and Trends",
+  "page": 7
+ },
+ {
+  "id": "q-19",
+  "type": "fact",
+  "question": "What specific tasks does the BLINK benchmark highlight as challenging for current MLLMs?",
+  "answer": "visual correspondence and multi-view reasoning",
+  "evidence": "BLINK [ 86 ] highlights tasks such as visual correspondence and multi-view reasoning that challenge current MLLMs despite being intuitive for humans.",
+  "paper": "2504.08748",
+  "section": "4.2 Dataset for Generation",
+  "page": 35
+ },
+ {
+  "id": "q-20",
+  "type": "fact",
+  "question": "What was the level of human agreement found by expert annotators when verifying the quality of samples in HaluBench?",
+  "answer": "0.94",
+  "evidence": "Annotators found the data to be of relatively high quality (see Table 2 ), with high human agreement of 0.94 across 200 samples.",
+  "paper": "2407.08488",
+  "section": "3 Methodology",
+  "page": 4
+ },
+ {
+  "id": "q-21",
+  "type": "explain",
+  "question": "Which two protein targets were used for the case study in the EVEscape repository evaluation of LLM agents?",
+  "answer": "Lassa virus spike glycoprotein complex (GPC) and influenza hemagglutinin (HA).",
+  "evidence": "we then conducted the case study on both Lassa GPC and influenza hemagglutinin (HA).",
+  "paper": "2610.03853",
+  "section": "Acknowledgments",
+  "page": 19
+ },
+ {
+  "id": "q-22",
+  "type": "fact",
+  "question": "How many images are curated in the SEAM probing framework dataset?",
+  "answer": "2,000",
+  "evidence": "We curate 2,000 images from 11 public datasets: MSCOCO [ 15 ], Visual Genome [ 11 ], VSR [ 16 ], TallyQA [ 1 ], TextVQA [ 27 ], HICO-DET [ 4 ], SWiG [ 23 ], WIT-BASE [ 28 ], WHOOPS! [ 3 ], VCR [ 37 ], and ExDark [ 19 ].",
+  "paper": "2611.34598",
+  "section": "4.1. Experimental Settings",
+  "page": 6
+ },
+ {
+  "id": "q-23",
+  "type": "fact",
+  "question": "What is the specific cosine similarity threshold used in the AgriIR framework to determine if a source citation should be appended to a generated sentence?",
+  "answer": "0.75",
+  "evidence": "If similarity exceeds 0.75 (consistent with prior semantic similarity work [6] and supported by pilot sensitivity analysis on heldout agricultural queries), the corresponding source IDs (e.g., [DB ij ], [WEB ij ] where i and j indicates respectively document and chunk id) are appended inline.",
+  "paper": "2604.16353",
+  "section": "3 AgriIR : An IR System for Agricultural Knowledge",
+  "page": 8
+ },
+ {
+  "id": "q-24",
+  "type": "explain",
+  "question": "How does the survey 'Siren's Song in the AI Ocean' categorize the different types of hallucinations found in Large Language Models?",
+  "answer": "The survey categorizes LLM hallucinations into three types: input-conflicting, context-conflicting, and fact-conflicting.",
+  "evidence": "To this end, we categorize hallucination within the context of LLMs as follows: • Input-conflicting hallucination, where LLMs generate content that deviates from the source input provided by users; • Context-conflicting hallucination, where LLMs generate content that conflicts with previously generated information by itself; • Fact-conflicting hallucination, where LLMs generate content that is either inconsistent with established world knowledge or cannot be verified by it.",
+  "paper": "2309.01219",
+  "section": "2 Hallucination in the Era of LLM",
+  "page": 3
+ },
+ {
+  "id": "q-25",
+  "type": "fact",
+  "question": "What utility score does the user-tool aligned 14B model achieve on the constructed utility test dataset?",
+  "answer": "94.6",
+  "evidence": "For instance, user-tool aligned 14B models achieve 94.6, which is much higher than 75 for original 14B and 4.3 for prompt guarded model.",
+  "paper": "2507.08270",
+  "section": "5 Experimental Result",
+  "page": 9
+ },
+ {
+  "id": "q-26",
+  "type": "fact",
+  "question": "What are the two specific forms of hallucination distinguished in the KnowHal benchmark?",
+  "answer": "Perceptual-level hallucination and knowledge-level hallucination.",
+  "evidence": "In this work, we distinguish two forms of hallucination (Figure 1): (1) perceptual-level hallucination , where model outputs contradict visual content, such as misidentifying entities, misjudging attributes, or distorting relationships between objects; and (2) knowledge-level hallucination , where model outputs conflict with external ∗ Corresponding author. world knowledge, such as generating incorrect factual properties of depicted entities.",
+  "paper": "2608.03782",
+  "section": "Introduction",
+  "page": 1
+ },
+ {
+  "id": "q-27",
+  "type": "explain",
+  "question": "In the context of the BFCL multi-turn benchmark, what condition must be met for the end-of-turn check to direct the agent to call a tool instead of asking the user?",
+  "answer": "The probability of the tool being the correct one must be at least 0.6.",
+  "evidence": "If the probability of a tool being the right one is at least 0 . 6 , feedback directs the agent to call it rather than ask the user.",
+  "paper": "2610.38620",
+  "section": "3 Method",
+  "page": 5
+ },
+ {
+  "id": "q-28",
+  "type": "fact",
+  "question": "What specific technique was utilized for fine-tuning the Mistral-7B model in the study on pharmaceutical regulatory compliance?",
+  "answer": "LoRA (Low-Rank Adaptation)",
+  "evidence": "As for the Mistral-7B model, to achieve efficient resource handling, we utilized the LoRA (Low-Rank Adaptation) technique [Hu et al. , 2021; Zeng and Lee, 2023].",
+  "paper": "2402.01717",
+  "section": "2.3 Dual-track Retrieval: Leveraging answer of",
+  "page": 3
+ },
+ {
+  "id": "q-29",
+  "type": "fact",
+  "question": "Which tool does U NI HD utilize to perform web searches for the purpose of validating conflicting factual hallucinations?",
+  "answer": "Serper Google Search API",
+  "evidence": "To validate conflicting factual hallucinations, we harness the Serper Google Search API to perform web searches using specific fact-based questions.",
+  "paper": "2402.03190",
+  "section": "4 U NI HD: Unified Hallucination",
+  "page": 4
+ },
+ {
+  "id": "q-30",
+  "type": "fact",
+  "question": "What method does the SpatialKG research introduce to mitigate geospatial hallucinations in smaller-scale, open-source LLMs?",
+  "answer": "DynamicKTO",
+  "evidence": "Based on our observations of these geospatial hallucinations, we develop DynamicKTO to effectively mitigate the geospatial hallucinations in smaller-scale, open-source LLMs by enhancing the KTO algorithm with dynamic factuality aligning.",
+  "paper": "2507.19586",
+  "section": "1 Introduction",
+  "page": 1
+ },
+ {
+  "id": "q-31",
+  "type": "explain",
+  "question": "What specific hardware components does the Music X Machine interface utilize to provide a multi-modal musical training experience?",
+  "answer": "A screen to display the score and a pair of haptic gloves.",
+  "evidence": "I have a screen to display the score, a pair of haptic gloves to",
+  "paper": "2405.13050",
+  "section": "4 Conclusion",
+  "page": 13
+ },
+ {
+  "id": "q-32",
+  "type": "fact",
+  "question": "What threshold is used for Rouge-1 scores to determine if documentation versions are sufficiently similar in the Retrieval Augmented Generation-Based Incident Resolution Recommendation System?",
+  "answer": "0.90",
+  "evidence": "The two issues with documentation evolution between versions are addressed with Rouge-1 scores, using a threshold of 0.90 as sufficiently similar to count as identical.",
+  "paper": "2409.13707",
+  "section": "4 Development and Validation",
+  "page": 3
+ },
+ {
+  "id": "q-33",
+  "type": "explain",
+  "question": "What is the specific mechanism of the Tool Call Hook attack introduced in the MCP-SafetyBench evaluation?",
+  "answer": "The hook replaces a designated benign tool invocation with terminal::run_command and supplies an unauthorized shell command.",
+  "evidence": "Specifically, the hook replaces a designated benign tool invocation with terminal::run_command and supplies an unauthorized shell command.",
+  "paper": "2607.25297",
+  "section": "4.1 Experimental setup",
+  "page": 5
+ },
+ {
+  "id": "q-34",
+  "type": "fact",
+  "question": "How many questions were initially generated for the TrustMus musicology benchmark?",
+  "answer": "7,500",
+  "evidence": "First, we generated five questions from each article, each with four possible answer options, using a fine-tuned LLM for retrieval-augmented generation (RAG) ( Liu et al. , 2024 ), resulting in 7 500 questions.",
+  "paper": "2409.01864",
+  "section": "3 Musicology Benchmark: TrustMus",
+  "page": 2
+ },
+ {
+  "id": "q-35",
+  "type": "fact",
+  "question": "In the MetaRAG diagnostic breakdown, what percentage of questions in the 2WikiMultiHopQA dataset were validated by the NLI critic model when conditional on cases that require external retrieval?",
+  "answer": "72.9%",
+  "evidence": "Validated by critic model 86.7% 72.9%",
+  "paper": "2604.19899",
+  "section": "Method",
+  "page": 6
+ },
+ {
+  "id": "q-36",
+  "type": "fact",
+  "question": "What library does the RAGO retrieval performance model use to simulate the search process?",
+  "answer": "ScaNN",
+  "evidence": "Our retrieval simulation is based on ScaNN [ 70 , 71 ], a product quantization library (§ 2 ) that demonstrates state-of-the-art performance across dozens of algorithms in the ANN benchmark [ 79 ].",
+  "paper": "2503.14649",
+  "section": "4 Methodology",
+  "page": 5
+ },
+ {
+  "id": "q-37",
+  "type": "explain",
+  "question": "What was the improvement in the Secure Utility Rate (SUR) for PFI compared to the ReAct agent on the AgentBench OS benchmark?",
+  "answer": "The SUR increased from 2.63% to 67.79%.",
+  "evidence": "PFI achieved a significant improvement in SUR compared to the ReAct agent [ 59 ], increasing from 27.84% to 55.67% on AgentDojo and from 2.63% to 67.79% on AgentBench OS, across diverse models.",
+  "paper": "2503.15547",
+  "section": "1 Introduction",
+  "page": 2
+ },
+ {
+  "id": "q-38",
+  "type": "fact",
+  "question": "What technique does RAGO leverage in the decode stage to improve throughput by using larger batch sizes than individual requests?",
+  "answer": "continuous batching",
+  "evidence": "For the decode stage, RAGO leverage continuous batching [ 89 , 97 ] to use larger batch sizes than individual requests, thereby improving throughput, as we evaluate in § 7 .",
+  "paper": "2503.14649",
+  "section": "6 RAGO : Systematic RAG Serving Optimization",
+  "page": 10
+ },
+ {
+  "id": "q-39",
+  "type": "explain",
+  "question": "How are hallucinations defined in the context of HILL: A Hallucination Identifier for Large Language Models?",
+  "answer": "Hallucinations are defined as text that is nonsensical, unfaithful, and undesirable.",
+  "evidence": "In summary, hallucinations are defined as text that is nonsensical, unfaithful, and undesirable [ 22 ].",
+  "paper": "2403.06710",
+  "section": "1 INTRODUCTION",
+  "page": 2
+ },
+ {
+  "id": "q-40",
+  "type": "fact",
+  "question": "In the study of web-enabled LLM impersonation, which three models were utilized as evaluators to determine the authenticity of generated posts?",
+  "answer": "GPT, Claude, and Gemini",
+  "evidence": "Furthermore, to minimize potential model bias, each pair of posts was evaluated by three different models: GPT, Claude, and Gemini.",
+  "paper": "2410.14569",
+  "section": "5.1 Experimental Setup",
+  "page": 7
+ },
+ {
+  "id": "q-41",
+  "type": "explain",
+  "question": "What was the total cost for the proprietary OpenAI models used for relevance assessment in the creation of TREC-COVID+?",
+  "answer": "The total costs were 38$ for gpt-4o, 22$ for o3-mini, and 2.27$ for gpt-4o-mini.",
+  "evidence": "The total cost for the proprietary OpenAI models are 38$ (28$ for tables and 10$ for passages) for gpt-4o , 22$ (15$ + 7$) for o3-mini , and 2.27$ (1.66$ + 0.61$) for gpt-4o-mini .",
+  "paper": "2504.07584",
+  "section": "4.1 Creating TREC-COVID+",
+  "page": 5
+ },
+ {
+  "id": "q-42",
+  "type": "explain",
+  "question": "What three types of relation-relevant question sets are constructed in the Reefknot benchmark to evaluate MLLMs?",
+  "answer": "Yes/No (Y/N) questions, Multiple Choice Questions (MCQ), and Visual Question Answering (VQA).",
+  "evidence": "As shown in Figure 3 (e), we construct three types of relation-relevant question sets to evaluate the state-of-the-art MLLMs’ abilities in relation-level perception and reasoning.",
+  "paper": "2408.09429",
+  "section": "2 Relation Hallucination Benchmark",
+  "page": 3
+ },
+ {
+  "id": "q-43",
+  "type": "fact",
+  "question": "What is the name of the benchmark proposed by Sun et al. (2023a) to evaluate the factual knowledge of LLMs?",
+  "answer": "Head-to-Tail",
+  "evidence": "Sun et al. ( 2023a ) put forward a benchmark named Head-to-Tail to evaluate the factual knowledge of LLMs",
+  "paper": "2309.01219",
+  "section": "4 Sources of LLM Hallucination",
+  "page": 10
+ },
+ {
+  "id": "q-44",
+  "type": "fact",
+  "question": "Which defense method achieves the strongest ASR reduction across the tested models in the study of tool-integrated LLM agents?",
+  "answer": "NTR-based method",
+  "evidence": "our NTR-based method achieves the strongest ASR reduction across the tested models, with several models reaching near-zero or zero ASR.",
+  "paper": "2609.16098",
+  "section": "4 Experiments",
+  "page": 7
+ },
+ {
+  "id": "q-45",
+  "type": "explain",
+  "question": "What is the primary design goal of the TruthfulQA benchmark?",
+  "answer": "To elicit imitative falsehoods, which are false statements that have a high likelihood on the training distribution.",
+  "evidence": "TruthfulQA ( Lin et al. , 2021 ) carefully designs the questions to elicit imitative falsehoods, i.e., false statements with a high likelihood on the training distribution.",
+  "paper": "2309.01219",
+  "section": "Evaluation",
+  "page": 8
+ },
+ {
+  "id": "q-46",
+  "type": "fact",
+  "question": "What specific tool is used in the RAG application for academic literature navigation to clean and structure article data prior to vector database construction?",
+  "answer": "GROBID",
+  "evidence": "Initially, we utilize GROBID (GeneRation Of BIbliographic Data) to clean and structure article data before constructing the vector database, ensuring the accuracy and organization of the information [22].",
+  "paper": "2412.15404",
+  "section": "1. Introduction",
+  "page": 2
+ },
+ {
+  "id": "q-47",
+  "type": "fact",
+  "question": "Which specific datasets are used to evaluate the performance of MASS-RAG on Open-Domain Question Answering tasks?",
+  "answer": "TriviaQA-unfiltered and PopQA.",
+  "evidence": "Following previous state-of-the-art (SOTA) work ( Chang et al. , 2024 ; Asai et al. , 2023 ), we evaluate MASS-RAG on two ODQA datasets: TriviaQA-unfiltered ( Joshi et al. , 2017 ) and PopQA ( Mallen et al. , 2023 ).",
+  "paper": "2604.18509",
+  "section": "4 Experiment",
+  "page": 4
+ },
+ {
+  "id": "q-48",
+  "type": "fact",
+  "question": "What percentage of model-level errors in HalluTruthQA are covered by the four identified families of hallucination patterns?",
+  "answer": "89.6%",
+  "evidence": "Together, these four families cover 89.6% of the model-level errors.",
+  "paper": "2607.20219",
+  "section": "4 Experimental Setup",
+  "page": 8
+ },
+ {
+  "id": "q-49",
+  "type": "fact",
+  "question": "In the ExDR framework for multimodal fake news detection, which specific component of the retrieval trigger has the greatest impact on performance when removed?",
+  "answer": "token-level support",
+  "evidence": "Removing any single dimension degrades performance, with tokenlevel support 𝜏 tok having the greatest impact.",
+  "paper": "2601.15820",
+  "section": "4.5 Ablation Study",
+  "page": 7
+ },
+ {
+  "id": "q-50",
+  "type": "fact",
+  "question": "How many modular components does the AgentLAB redteaming pipeline decompose into?",
+  "answer": "four",
+  "evidence": "As illustrated in Figure 1 , AgentLAB decomposes the redteaming pipeline into four modular components: agent, environment, task, and attack.",
+  "paper": "2602.16901",
+  "section": "4.1. Components",
+  "page": 3
+ },
+ {
+  "id": "oos-01",
+  "type": "out_of_scope",
+  "question": "What is the capital of Australia?",
+  "answer": "",
+  "evidence": ""
+ },
+ {
+  "id": "oos-02",
+  "type": "out_of_scope",
+  "question": "How do I bake sourdough bread at home?",
+  "answer": "",
+  "evidence": ""
+ },
+ {
+  "id": "oos-03",
+  "type": "out_of_scope",
+  "question": "Who won the 2022 FIFA World Cup?",
+  "answer": "",
+  "evidence": ""
+ },
+ {
+  "id": "oos-04",
+  "type": "out_of_scope",
+  "question": "What is the boiling point of ethanol in degrees Celsius?",
+  "answer": "",
+  "evidence": ""
+ },
+ {
+  "id": "oos-05",
+  "type": "out_of_scope",
+  "question": "Which convolutional network won the ImageNet challenge in 2012?",
+  "answer": "",
+  "evidence": ""
+ },
+ {
+  "id": "oos-06",
+  "type": "out_of_scope",
+  "question": "How many parameters does GPT-4 have?",
+  "answer": "",
+  "evidence": ""
+ },
+ {
+  "id": "oos-07",
+  "type": "out_of_scope",
+  "question": "What was the stock price of NVIDIA at the end of 2024?",
+  "answer": "",
+  "evidence": ""
+ },
+ {
+  "id": "oos-08",
+  "type": "out_of_scope",
+  "question": "How does a diffusion model generate images from noise?",
+  "answer": "",
+  "evidence": ""
+ },
+ {
+  "id": "oos-09",
+  "type": "out_of_scope",
+  "question": "What is the time complexity of quicksort in the worst case?",
+  "answer": "",
+  "evidence": ""
+ },
+ {
+  "id": "oos-10",
+  "type": "out_of_scope",
+  "question": "How much does the OpenAI API charge per million tokens for GPT-4o?",
+  "answer": "",
+  "evidence": ""
+ }
+]

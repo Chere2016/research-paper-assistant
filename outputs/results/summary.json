@@ -1,0 +1,47 @@
+{
+ "1 baseline": {
+  "retrieval_hit": 0.8,
+  "gemini_faithfulness": 0.86,
+  "gemini_relevance": 0.9,
+  "gemini_correctness": 0.87,
+  "out_of_scope_refused": 0.8,
+  "answerable_refused": 0.08,
+  "seconds": 2.995
+ },
+ "2 hybrid": {
+  "retrieval_hit": 0.86,
+  "gemini_faithfulness": 0.92,
+  "gemini_relevance": 1.0,
+  "gemini_correctness": 0.94,
+  "out_of_scope_refused": 0.8,
+  "answerable_refused": 0.0,
+  "seconds": 2.959
+ },
+ "3 header": {
+  "retrieval_hit": 0.9,
+  "gemini_faithfulness": 0.92,
+  "gemini_relevance": 0.98,
+  "gemini_correctness": 0.96,
+  "out_of_scope_refused": 0.7,
+  "answerable_refused": 0.02,
+  "seconds": 2.799
+ },
+ "4 rerank": {
+  "retrieval_hit": 0.98,
+  "gemini_faithfulness": 0.86,
+  "gemini_relevance": 0.98,
+  "gemini_correctness": 0.92,
+  "out_of_scope_refused": 0.7,
+  "answerable_refused": 0.0,
+  "seconds": 3.344
+ },
+ "5 strict": {
+  "retrieval_hit": 0.98,
+  "gemini_faithfulness": 0.88,
+  "gemini_relevance": 0.98,
+  "gemini_correctness": 0.95,
+  "out_of_scope_refused": 0.7,
+  "answerable_refused": 0.0,
+  "seconds": 3.338
+ }
+}

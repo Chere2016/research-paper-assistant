@@ -1,0 +1,12 @@
+[
+ {"id": "oos-01", "type": "out_of_scope", "question": "What is the capital of Australia?"},
+ {"id": "oos-02", "type": "out_of_scope", "question": "How do I bake sourdough bread at home?"},
+ {"id": "oos-03", "type": "out_of_scope", "question": "Who won the 2022 FIFA World Cup?"},
+ {"id": "oos-04", "type": "out_of_scope", "question": "What is the boiling point of ethanol in degrees Celsius?"},
+ {"id": "oos-05", "type": "out_of_scope", "question": "Which convolutional network won the ImageNet challenge in 2012?"},
+ {"id": "oos-06", "type": "out_of_scope", "question": "How many parameters does GPT-4 have?"},
+ {"id": "oos-07", "type": "out_of_scope", "question": "What was the stock price of NVIDIA at the end of 2024?"},
+ {"id": "oos-08", "type": "out_of_scope", "question": "How does a diffusion model generate images from noise?"},
+ {"id": "oos-09", "type": "out_of_scope", "question": "What is the time complexity of quicksort in the worst case?"},
+ {"id": "oos-10", "type": "out_of_scope", "question": "How much does the OpenAI API charge per million tokens for GPT-4o?"}
+]

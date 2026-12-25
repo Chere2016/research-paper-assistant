@@ -1,0 +1,43 @@
+# basic facts about the project
+[project]
+name = "paper-assistant"
+version = "0.1.0"
+description = "A research-paper assistant: RAG chat over open-licence arXiv papers with citations, an agent with an MCP server, and a measured evaluation"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # reading PDFs: text with page numbers and font sizes (to find section headings)
+    "pymupdf>=1.26",
+    # search: embeddings, vector database, keyword search, reranker
+    "sentence-transformers>=5.1",
+    "qdrant-client>=1.15",
+    "rank-bm25>=0.2.2",
+    # the language models: local (Ollama) and API (Gemini), and checking their JSON
+    "ollama>=0.6",
+    "google-genai>=1.50",
+    "pydantic>=2.10",
+    # agent tools as an MCP server
+    "mcp>=1.20",
+    # evaluation runs and tracing
+    "mlflow>=3.5",
+    # the web page
+    "gradio>=5.0",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel", "nbconvert", "pytest>=8.3", "ruff>=0.14"]
+
+# this is an app, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+
+# pytest finds the src folder from the project folder
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
